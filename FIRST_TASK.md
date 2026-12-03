@@ -1,19 +1,17 @@
-# Your first CALF Workbench task
+# Your first Harness task
 
-[Install](INSTALL.md) · [Screen guide](UI_GUIDE.md) · [한국어](FIRST_TASK_KR.md)
+[Install](INSTALL.md) · [한국어](FIRST_TASK_KR.md)
 
-1. Select one project with **Choose workspace**.
-2. Use **Connect AI** for your existing account and runtime. A saved selection is separate from authentication and execution approval.
-3. Open **Start a task** to see readiness and the next step. Describe your result, what to preserve and how to check it. **Use a request outline** helps with an empty draft; it neither replaces existing input nor submits it.
-4. Use **Check setup** to find supported project checks, review the request and choose **Submit**. Discovering checks does not execute or pass them.
-5. Read **Current**, **Recorded** and **Next** in **Result summary**, then review Diff and Evidence. Changed files or check context can invalidate current completion while retaining past success.
+1. Connect your agent through the [host guide](HOST_CONNECTIONS.md) and start a new session in a small project with working tests.
+2. Give the agent a small task. State the expected result, the scope of changes and the project check it should run.
+3. Review the changes and recorded verification results. Use the [work protocol](WORK_PROTOCOL.md) or the [SDK task example](sdk/examples/tasks.py) to query task records from another tool.
 
-![Actual Workbench 1.9.16 first-task guide](ui-macos-first-task.png)
+For a terminal-only Codex session, verify the existing Codex login and run the task from the extracted Harness directory. Use the path to a project with supported checks.
 
-CJK drafts are supported. Light/Dark and monitor folding change presentation while preserving the draft and contract. The screenshot is an actual window with separate example records, not proof of a submitted AI task.
+```sh
+./calf task connect codex
+./calf task run /absolute/project "Fix the invoice rounding bug and run the project tests"
+./calf task list
+```
 
-Existing supported project checks and tools are required. The guide does not create acceptance criteria or grant approval. Preserve the complete records home, contracts, settings and retained task runtimes.
-
-## A correction you keep adding
-
-Save the same correction from two different tasks and choose it for a later draft when useful. See [correction suggestions](REQUEST_GUIDANCE.md).
+On Windows PowerShell, use `.\calf.exe` in place of `./calf`.

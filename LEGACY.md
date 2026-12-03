@@ -1,5 +1,7 @@
 # Earlier releases · Legacy / 이전 배포
 
+[Workbench 1.9.26 release](https://github.com/VibePakcr/CALF/releases/tag/v1.9.26) · [Workbench 1.9.26 documentation archive](https://github.com/VibePakcr/CALF/tree/520320535aa6066e58b4e62a22946836e0d107b4)
+
 Previous releases retained: [Harness 1.8.23](https://github.com/VibePakcr/CALF/releases/tag/v1.8.23) · [Workbench 1.9.20](https://github.com/VibePakcr/CALF/releases/tag/v1.9.20).
 
 Previous releases retained: [Harness 1.8.22](https://github.com/VibePakcr/CALF/releases/tag/v1.8.22) · [Workbench 1.9.19](https://github.com/VibePakcr/CALF/releases/tag/v1.9.19).
@@ -17,7 +19,6 @@ This index separates earlier releases from the currently recommended version of 
 
 제품별 현재 권장 버전과 이전 배포를 구분하는 목록입니다. Legacy 표시는 보관 분류이며 그 자체로 지원 종료를 선언하지 않습니다. 기존 태그·파일·해시·주소는 유지합니다. 이전 작업이 참조하는 실행 파일을 보존하고 복귀 전 해당 버전의 검증 범위를 확인하세요.
 
-Current: Harness 1.8.19 · Workbench 1.9.16 · SDK 0.2.11 (unchanged).
 
 | Version / 버전 | Published / 게시일 | GitHub | GitLab |
 | --- | --- | --- | --- |
