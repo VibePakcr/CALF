@@ -11,7 +11,3 @@
 받은 파일의 SHA-256을 해당 릴리즈의 `SHA256SUMS`와 비교하세요. 새 폴더에 압축을 풀고, 기존 기록·계약·설정과 이전 작업의 런타임은 유지합니다. 운영체제별 준비 사항은 [설치 안내](INSTALL_KR.md)를 확인하세요.
 
 Compare the downloaded file’s SHA-256 with `SHA256SUMS` on its release page. Extract to a new folder and keep existing records, contracts, settings and task runtimes. See [Installation](INSTALL.md) for OS requirements.
-
-이전에 받은 버전은 [Legacy 목록](LEGACY.md)에서 찾을 수 있습니다.
-
-Find earlier versions in [Legacy](LEGACY.md).

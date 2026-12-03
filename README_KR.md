@@ -8,6 +8,6 @@ CALF(Controlled Agent Lifecycle Framework)는 AI 에이전트에 맡긴 요청, 
 - [작업 프로토콜](WORK_PROTOCOL_KR.md)
 - [로컬 MCP](MCP_TOOL_EVALUATION_KR.md)
 - [SDK와 연동 예제](SDK_README_KR.md)
-- [현재 배포](CURRENT_RELEASE_KR.md)와 [이전 배포](LEGACY.md)
+- [현재 배포](CURRENT_RELEASE_KR.md)
 
 CALF는 무료로 사용할 수 있습니다. 네이티브 코어의 소스는 비공개입니다. SDK와 어댑터에는 각 구성 요소에 포함된 라이선스가 적용됩니다. 연결한 AI 서비스의 요금과 이용 조건은 해당 서비스에서 확인하세요.

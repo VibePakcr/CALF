@@ -8,6 +8,6 @@ CALF (Controlled Agent Lifecycle Framework) tracks agent requests, file changes 
 - [Work protocol](WORK_PROTOCOL.md)
 - [Local MCP](MCP_TOOL_EVALUATION.md)
 - [SDK and integration examples](SDK_README.md)
-- [Current release](CURRENT_RELEASE.md) and [earlier releases](LEGACY.md)
+- [Current release](CURRENT_RELEASE.md)
 
 CALF is free to use. The native core is proprietary. SDK and adapter components are distributed under their accompanying licenses. Connected AI services have their own terms and fees.
